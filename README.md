@@ -10,8 +10,8 @@ Sankalp Karthi - MSc AI & ML @ University of Birmingham | India Postgraduate Cha
 [~] status --current
 - 🔭 Architecting scalable, multi-agent reasoning engines on GCP.
 - 🌱 Building highly optimized data pipelines for temporal tracking and sentiment analysis (Stealth).
-- 🎓 Researching self-supervised world models for my upcoming Master's dissertation.
-- 🏆 Recently awarded "Most Likely to Launch/Spin Out" at UoB Boffin's Den for a 5-pence/run cloud orchestrator.
+- 🎓 Researching multi-agent pipeline for my upcoming Master's dissertation.
+- 🏆 Recently awarded "Most Likely to Launch/Spin Out" at Google & UoB Boffin's Den.
 ```
 
 ### ⚙️ Architecture & Core Stack
